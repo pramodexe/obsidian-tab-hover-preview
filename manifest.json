@@ -1,0 +1,10 @@
+{
+  "id": "tab-hover-preview",
+  "name": "Tab Hover Preview",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Hover over a tab to see a small card with its title, folder and a thumbnail, like in a browser.",
+  "author": "pramodexe",
+  "authorUrl": "https://github.com/pramodexe",
+  "isDesktopOnly": true
+}
